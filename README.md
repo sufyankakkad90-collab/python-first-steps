@@ -52,5 +52,5 @@ Corrections, new exercises and translations are welcome. See [CONTRIBUTING.md](C
 
 ## Author and licence
 
-Created by Sufyan Panginikkadan, Computer Science teacher, UAE.
+Created by Sufyan Panginikkadan, Computer Science & ICT teacher, Sharjah,UAE.
 Free to use, change and share under the [MIT License](LICENSE).
